@@ -51,7 +51,7 @@ with tab1:
     
     col1, col2 = st.columns(2)
     with col1:
-        pesan_lisensi = st.text_input("Teks ID Lisensi", value="Zahran-ITERA-Kel2")
+        pesan_lisensi = st.text_input("Teks ID Lisensi", value="Lisensi-12345-ABCDE", max_chars=100)
         stego_key = st.number_input("Stego-Key (PIN Rahasia)", value=123456, step=1)
 
     if tipe_media == "🖼️ Gambar (PNG)":
